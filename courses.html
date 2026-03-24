@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modules — Vietnam History Capstone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ── Header ───────────────────────────────────────────── -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-md h-100 container-fluid px-3">
+      <a class="navbar-brand" href="index.html">Vietnam History Capstone</a>
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#mainNav"
+              aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+        <ul class="navbar-nav gap-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="courses.html">Modules</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ── Courses Hero ──────────────────────────────────────── -->
+  <section class="courses-hero">
+    <h1>Vietnam History Capstone</h1>
+    <p>A structured course exploring the Vietnam War era — the conflict, its causes,
+       and the social movements it inspired.</p>
+  </section>
+
+  <!-- ── Feature Image ─────────────────────────────────────── -->
+  <div class="courses-feature-img">
+    <figure>
+      <img src="images/the_hmong_migration.jpg"
+           alt="Panel 22 from The Hmong Migration series by Cy Thao, depicting Hmong displacement during the Vietnam War era in Laos">
+      <figcaption>
+        <p>One of 50 paintings in Cy Thao's <em>The Hmong Migration</em> (1993–2001), this panel depicts the
+           chaos of war and displacement in Laos — burning villages, circling helicopters, and fleeing families.
+           Thao, who fled Laos with his family in 1975, created the series to document the "secret war" in
+           northern Laos, a conflict that killed tens of thousands of Hmong people who had allied with the
+           United States. Painted in a deliberately simple, illustrative style evoking traditional Hmong story
+           tapestries, the full series is held in the collection of the Minneapolis Institute of Art.</p>
+        <p>Image from <a href="https://new.artsmia.org/stories/cy-thao-explains-how-he-created-his-epic-50-painting-series-on-hmong-history-and-why" target="_blank"><em><strong>The Hmong Migration</strong></em></a> by Cy Thao</p>
+      </figcaption>
+    </figure>
+  </div>
+
+  <!-- ── Progress Bar ─────────────────────────────────────── -->
+  <div class="courses-progress-section">
+    <div class="progress-wrap">
+      <p class="progress-label" id="progress-label">0 of 11 lessons completed</p>
+      <div class="progress">
+        <div class="progress-bar" id="progress-bar" role="progressbar"
+             style="width: 0%" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Course Accordion ──────────────────────────────────── -->
+  <section class="courses-body">
+    <div class="course-accordion accordion" id="courseAccordion">
+
+      <!-- ── Chapter 2: Background: The Road to War ─────────── -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" type="button"
+                  data-bs-toggle="collapse" data-bs-target="#ch2"
+                  aria-expanded="true" aria-controls="ch2">
+            Background: The Road to War
+          </button>
+        </h2>
+        <div id="ch2" class="accordion-collapse collapse show" data-bs-parent="#courseAccordion">
+          <div class="accordion-body">
+
+            <a href="courses/america-before-the-war.html" class="lesson-row">
+              <img src="images/WWII.jpg" alt="WWII" class="lesson-thumb">
+              <div class="lesson-info">
+                <p class="lesson-title">America before the Vietnam War</p>
+                <p class="lesson-desc">The postwar world, the Cold War, and America's early involvement</p>
+              </div>
+              <div class="lesson-check" data-lesson-id="america-before-the-war" role="button" aria-label="Mark complete">
+                <svg viewBox="0 0 12 10" xmlns="http://www.w3.org/2000/svg"><polyline points="1,5 4,8 11,1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+            </a>
+
+            <a href="courses/vietnam-before-the-war.html" class="lesson-row">
+              <img src="images/Viet+Minh+soldiers+in+1992.jpg" alt="Viet Minh soldiers" class="lesson-thumb">
+              <div class="lesson-info">
+                <p class="lesson-title">Vietnam Before the American War</p>
+                <p class="lesson-desc">Brief explanation of Vietnam and its history prior to the War</p>
+              </div>
+              <div class="lesson-check" data-lesson-id="vietnam-before-the-war" role="button" aria-label="Mark complete">
+                <svg viewBox="0 0 12 10" xmlns="http://www.w3.org/2000/svg"><polyline points="1,5 4,8 11,1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+            </a>
+
+            <a href="courses/the-cold-war.html" class="lesson-row">
+              <img src="images/missiles_242895814963bfeee139aaf5250811a2.jpg" alt="Cold War missiles" class="lesson-thumb">
+              <div class="lesson-info">
+                <p class="lesson-title">The Cold War</p>
+                <p class="lesson-desc">What was the Cold War and who did it involve?</p>
+              </div>
+              <div class="lesson-check" data-lesson-id="the-cold-war" role="button" aria-label="Mark complete">
+                <svg viewBox="0 0 12 10" xmlns="http://www.w3.org/2000/svg"><polyline points="1,5 4,8 11,1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+            </a>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- ── Chapter 3: The War in Vietnam ─────────────────── -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button"
+                  data-bs-toggle="collapse" data-bs-target="#ch3"
+                  aria-expanded="false" aria-controls="ch3">
+            The War in Vietnam
+          </button>
+        </h2>
+        <div id="ch3" class="accordion-collapse collapse" data-bs-parent="#courseAccordion">
+          <div class="accordion-body">
+
+            <a href="courses/war-breaks-out.html" class="lesson-row">
+              <img src="images/6660520_orig.jpg" alt="War in Vietnam" class="lesson-thumb">
+              <div class="lesson-info">
+                <p class="lesson-title">War Breaks Out</p>
+                <p class="lesson-desc">How America entered the war and the major events that defined it</p>
+              </div>
+              <div class="lesson-check" data-lesson-id="war-breaks-out" role="button" aria-label="Mark complete">
+                <svg viewBox="0 0 12 10" xmlns="http://www.w3.org/2000/svg"><polyline points="1,5 4,8 11,1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+            </a>
+
+            <a href="courses/the-combatants.html" class="lesson-row">
+              <img src="images/450-170-hero-soldier-marching-1000x675.jpeg" alt="Soldiers" class="lesson-thumb">
+              <div class="lesson-info">
+                <p class="lesson-title">The Combatants</p>
+                <p class="lesson-desc">American and Vietnamese soldiers who fought the war</p>
+              </div>
+              <div class="lesson-check" data-lesson-id="the-combatants" role="button" aria-label="Mark complete">
+                <svg viewBox="0 0 12 10" xmlns="http://www.w3.org/2000/svg"><polyline points="1,5 4,8 11,1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+            </a>
+
+            <a href="courses/us-withdrawal.html" class="lesson-row">
+              <img src="images/vietnam015.jpeg" alt="US withdrawal" class="lesson-thumb">
+              <div class="lesson-info">
+                <p class="lesson-title">US Withdrawal and the End of the War</p>
+                <p class="lesson-desc">How and why the United States left Vietnam</p>
+              </div>
+              <div class="lesson-check" data-lesson-id="us-withdrawal" role="button" aria-label="Mark complete">
+                <svg viewBox="0 0 12 10" xmlns="http://www.w3.org/2000/svg"><polyline points="1,5 4,8 11,1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+            </a>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- ── Chapter 4: Social Movements ───────────────────── -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button"
+                  data-bs-toggle="collapse" data-bs-target="#ch4"
+                  aria-expanded="false" aria-controls="ch4">
+            Social Movements and Activism of the Vietnam Era
+          </button>
+        </h2>
+        <div id="ch4" class="accordion-collapse collapse" data-bs-parent="#courseAccordion">
+          <div class="accordion-body">
+
+            <a href="courses/antiwar-protests.html" class="lesson-row">
+              <img src="images/May+Day+Protests+1971.jpg" alt="May Day Protests" class="lesson-thumb">
+              <div class="lesson-info">
+                <p class="lesson-title">Antiwar Protests</p>
+                <p class="lesson-desc">The growing movement against the war at home</p>
+              </div>
+              <div class="lesson-check" data-lesson-id="antiwar-protests" role="button" aria-label="Mark complete">
+                <svg viewBox="0 0 12 10" xmlns="http://www.w3.org/2000/svg"><polyline points="1,5 4,8 11,1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+            </a>
+
+            <a href="courses/civil-rights-black-power.html" class="lesson-row">
+              <img src="images/129340-050-6fa35ed5.jpg" alt="Civil Rights" class="lesson-thumb">
+              <div class="lesson-info">
+                <p class="lesson-title">Civil Rights / Black Power</p>
+                <p class="lesson-desc">Civil rights and Black Power movements during the Vietnam era</p>
+              </div>
+              <div class="lesson-check" data-lesson-id="civil-rights-black-power" role="button" aria-label="Mark complete">
+                <svg viewBox="0 0 12 10" xmlns="http://www.w3.org/2000/svg"><polyline points="1,5 4,8 11,1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+            </a>
+
+            <a href="courses/further-activism.html" class="lesson-row">
+              <img src="images/Jeanette+Rankin+Bridage.jpg" alt="Further Activism" class="lesson-thumb">
+              <div class="lesson-info">
+                <p class="lesson-title">Further Activism</p>
+                <p class="lesson-desc">Feminist, LGBTQ, and other activism movements of the era</p>
+              </div>
+              <div class="lesson-check" data-lesson-id="further-activism" role="button" aria-label="Mark complete">
+                <svg viewBox="0 0 12 10" xmlns="http://www.w3.org/2000/svg"><polyline points="1,5 4,8 11,1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+            </a>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- ── Chapter 5: Postwar ─────────────────────────────── -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button"
+                  data-bs-toggle="collapse" data-bs-target="#ch5"
+                  aria-expanded="false" aria-controls="ch5">
+            Postwar
+          </button>
+        </h2>
+        <div id="ch5" class="accordion-collapse collapse" data-bs-parent="#courseAccordion">
+          <div class="accordion-body">
+
+            <a href="courses/postwar-vietnam.html" class="lesson-row">
+              <img src="images/Vietnamese-flag.jpg" alt="Vietnamese flag" class="lesson-thumb">
+              <div class="lesson-info">
+                <p class="lesson-title">Postwar Vietnam</p>
+                <p class="lesson-desc">Vietnam after the war — rebuilding and normalization</p>
+              </div>
+              <div class="lesson-check" data-lesson-id="postwar-vietnam" role="button" aria-label="Mark complete">
+                <svg viewBox="0 0 12 10" xmlns="http://www.w3.org/2000/svg"><polyline points="1,5 4,8 11,1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+            </a>
+
+            <a href="courses/legacy-of-the-war.html" class="lesson-row">
+              <img src="images/3ny5ga.jpg" alt="Legacy" class="lesson-thumb">
+              <div class="lesson-info">
+                <p class="lesson-title">Legacy of the War in America</p>
+                <p class="lesson-desc">How Vietnam shaped American culture, memory, and policy</p>
+              </div>
+              <div class="lesson-check" data-lesson-id="legacy-of-the-war" role="button" aria-label="Mark complete">
+                <svg viewBox="0 0 12 10" xmlns="http://www.w3.org/2000/svg"><polyline points="1,5 4,8 11,1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+            </a>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- ── Reference Materials ───────────────────────────── -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button"
+                  data-bs-toggle="collapse" data-bs-target="#ch-ref"
+                  aria-expanded="false" aria-controls="ch-ref">
+            Reference Materials
+          </button>
+        </h2>
+        <div id="ch-ref" class="accordion-collapse collapse" data-bs-parent="#courseAccordion">
+          <div class="accordion-body ref-body">
+
+            <div class="ref-group">
+              <p class="ref-heading">Overview</p>
+              <ul>
+                <li><a href="https://en.wikipedia.org/wiki/Vietnam_War" target="_blank">Vietnam War (Wikipedia)</a></li>
+                <li><a href="https://www.britannica.com/event/World-War-II" target="_blank">World War II (Britannica)</a></li>
+                <li><a href="https://www.britannica.com/event/Korean-War" target="_blank">Korean War (Britannica)</a></li>
+                <li><a href="https://www.history.com/topics/1960s" target="_blank">The 1960s (History.com)</a></li>
+                <li><a href="https://www.britannica.com/place/Soviet-Union" target="_blank">Soviet Union (Britannica)</a></li>
+              </ul>
+            </div>
+
+            <div class="ref-group">
+              <p class="ref-heading">US Policy &amp; Context</p>
+              <ul>
+                <li><a href="https://history.state.gov/milestones/1937-1945/american-isolationism" target="_blank">American Isolationism (State Dept.)</a></li>
+                <li><a href="https://www.archives.gov/milestone-documents/truman-doctrine" target="_blank">Truman Doctrine (National Archives)</a></li>
+                <li><a href="https://www.nationalww2museum.org/students-teachers/student-resources/research-starters/research-starters-gi-bill" target="_blank">The GI Bill (WWII Museum)</a></li>
+                <li><a href="https://guides.bpl.org/Congress/HUAC" target="_blank">HUAC (Boston Public Library)</a></li>
+                <li><a href="https://www.archives.gov/exhibits/powers-of-persuasion" target="_blank">WWII Propaganda Posters (National Archives)</a></li>
+                <li><a href="https://www.britannica.com/topic/mutual-assured-destruction" target="_blank">Mutually Assured Destruction (Britannica)</a></li>
+                <li><a href="https://www.britannica.com/topic/proxy-war" target="_blank">Proxy Wars (Britannica)</a></li>
+                <li><a href="https://alphahistory.com/coldwar/espionage/" target="_blank">Cold War Espionage (Alpha History)</a></li>
+                <li><a href="https://www.nps.gov/mapr/learn/manhattan-project.htm" target="_blank">The Manhattan Project (NPS)</a></li>
+                <li><a href="https://www.britannica.com/event/Watergate-Scandal" target="_blank">Watergate Scandal (Britannica)</a></li>
+                <li><a href="https://www.smithsonianmag.com/smart-news/notes-indicate-nixon-interfered-1968-peace-talks-180961627/" target="_blank">Nixon &amp; the 1968 Peace Talks (Smithsonian)</a></li>
+                <li><a href="https://millercenter.org/the-presidency/educational-resources/vietnamization" target="_blank">Vietnamization (Miller Center)</a></li>
+                <li><a href="https://millercenter.org/the-presidency/educational-resources/diem-coup" target="_blank">Coup Against President Diem (Miller Center)</a></li>
+                <li><a href="https://www.archives.gov/founding-docs/declaration-transcript" target="_blank">US Declaration of Independence (National Archives)</a></li>
+              </ul>
+            </div>
+
+            <div class="ref-group">
+              <p class="ref-heading">Vietnam &amp; the War</p>
+              <ul>
+                <li><a href="https://alphahistory.com/vietnamwar/french-colonialism-in-vietnam/" target="_blank">French Colonialism in Vietnam (Alpha History)</a></li>
+                <li><a href="https://vietnamtheartofwar.com/2019/02/26/the-first-indochina-war-1946-1954/" target="_blank">The First Indochina War (Vietnam: The Art of War)</a></li>
+                <li><a href="https://www.theguardian.com/world/2014/jul/01/dien-bien-phu-battle-france-vietnam-indochina-war" target="_blank">Battle of Dien Bien Phu (The Guardian)</a></li>
+                <li><a href="https://www.britannica.com/event/Geneva-Accords" target="_blank">Geneva Accords (Britannica)</a></li>
+                <li><a href="https://saigoneer.com/old-saigon/old-saigon-categories/2073-when-the-japanese-occupied-vietnam-part-i" target="_blank">Japanese Occupation of Vietnam (Saigoneer)</a></li>
+                <li><a href="https://historymatters.gmu.edu/d/5139/" target="_blank">Ho Chi Minh's Declaration of Independence (History Matters)</a></li>
+                <li><a href="https://www.cfr.org/blog/twe-remembers-thich-quang-ducs-self-immolation" target="_blank">Thich Quang Duc's Self-Immolation (CFR)</a></li>
+                <li><a href="https://www.britannica.com/topic/Tet-Offensive" target="_blank">Tet Offensive (Britannica)</a></li>
+                <li><a href="https://www.history.com/topics/vietnam-war/operation-rolling-thunder" target="_blank">Operation Rolling Thunder (History.com)</a></li>
+                <li><a href="https://www.enemyinmirror.com/haiphong-incident/" target="_blank">Bombing of Haiphong (Enemy in Mirror)</a></li>
+                <li><a href="https://www.pbs.org/wgbh/americanexperience/features/two-days-in-october-origins-napalm/" target="_blank">Origins of Napalm (PBS)</a></li>
+                <li><a href="https://www.history.com/topics/vietnam-war/agent-orange-1" target="_blank">Agent Orange (History.com)</a></li>
+                <li><a href="https://www.gilderlehrman.org/ap-us-history/period-8?modal=/history-resources/essays/vietnam-war-and-my-lai-massacre" target="_blank">My Lai Massacre (Gilder Lehrman)</a></li>
+                <li><a href="https://www.vanityfair.com/news/2015/04/vietnam-war-napalm-girl-photo-today" target="_blank">"Napalm Girl" Photo (Vanity Fair)</a></li>
+                <li><a href="https://www.history.com/this-day-in-history/paris-peace-accords-signed" target="_blank">Paris Peace Accords (History.com)</a></li>
+                <li><a href="https://www.vietnam.ttu.edu/exhibits/saigon/" target="_blank">Fall of Saigon (Texas Tech Vietnam Archive)</a></li>
+                <li><a href="https://ycphistpolisci.com/not-just-a-pretty-face-the-exploitation-and-disregard-of-vietnamese-women-during-the-vietnam-war/" target="_blank">Vietnamese Women During the War</a></li>
+                <li><a href="https://www.liberationschool.org/the-legacy-of-vietnamese-women/" target="_blank">Legacy of Vietnamese Women (Liberation School)</a></li>
+              </ul>
+            </div>
+
+            <div class="ref-group">
+              <p class="ref-heading">Combatants &amp; Military</p>
+              <ul>
+                <li><a href="https://www.britannica.com/topic/Office-of-Strategic-Services" target="_blank">OSS (Britannica)</a></li>
+                <li><a href="https://www.redcross.org/about-us/news-and-events/news/2021/donut-dollies-supported-us-service-members-during-vietnam-war.html" target="_blank">Donut Dollies (Red Cross)</a></li>
+                <li><a href="https://www.vintag.es/2018/03/female-viet-cong-soldiers.html" target="_blank">Female Viet Cong Soldiers (Vintagé)</a></li>
+                <li><a href="https://www.history.com/this-day-in-history/fragging-on-the-rise-in-u-s-units" target="_blank">Fragging (History.com)</a></li>
+                <li><a href="https://www.pritzkermilitary.org/explore/vietnam-war/pows-vietnam" target="_blank">POWs in Vietnam (Pritzker Military)</a></li>
+                <li><a href="https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197501/brutality-and-endurance/" target="_blank">Brutality and Endurance — POWs (Air Force Museum)</a></li>
+                <li><a href="https://cherrieswriter.com/2018/04/10/friendly-fire-during-the-vietnam-war/" target="_blank">Friendly Fire Statistics (Cherries Writer)</a></li>
+                <li><a href="https://www.starnewsonline.com/story/opinion/2017/11/12/back-then-vietnam-casualty-counts-reported-daily-in-1967/17073437007/" target="_blank">Daily Casualty Counts in 1967 (Star News)</a></li>
+                <li><a href="https://www.aspeninstitute.org/programs/agent-orange-in-vietnam-program/cleaning-up-contaminated-soil/" target="_blank">Agent Orange Cleanup Efforts (Aspen Institute)</a></li>
+              </ul>
+            </div>
+
+            <div class="ref-group">
+              <p class="ref-heading">Antiwar Movement</p>
+              <ul>
+                <li><a href="https://firstamendment.mtsu.edu/article/students-for-a-democratic-society/" target="_blank">Students for a Democratic Society — SDS (MTSU)</a></li>
+                <li><a href="https://thenonviolenceproject.wisc.edu/2023/03/28/student-mobilization-committee-to-end-the-war-in-vietnam/" target="_blank">Student Mobilization Committee — SMC (UW)</a></li>
+                <li><a href="https://www.vvaw.org/about/" target="_blank">Vietnam Veterans Against the War — VVAW</a></li>
+                <li><a href="https://www.nytimes.com/1971/04/24/archives/veterans-discard-medals-in-war-protest-at-capitol-veterans-discard.html" target="_blank">VVAW: Operation Dewey Canyon III (NYT)</a></li>
+                <li><a href="https://library.georgetown.edu/exhibition/most-influential-protest-you%E2%80%99ve-never-heard-may-day-1971" target="_blank">May Day 1971 Protests (Georgetown Library)</a></li>
+                <li><a href="https://depts.washington.edu/antiwar/may1970strike.shtml" target="_blank">Student Strike Following Kent State (UW)</a></li>
+                <li><a href="https://www.britannica.com/topic/Weathermen" target="_blank">The Weather Underground (Britannica)</a></li>
+                <li><a href="https://2009-2017.state.gov/r/pa/ei/biog/203657.htm" target="_blank">John Kerry (State Dept.)</a></li>
+              </ul>
+            </div>
+
+            <div class="ref-group">
+              <p class="ref-heading">Civil Rights &amp; Social Movements</p>
+              <ul>
+                <li><a href="https://www.pbs.org/hueypnewton/actions/actions_cointelpro.html" target="_blank">COINTELPRO (PBS)</a></li>
+                <li><a href="https://snccdigital.org/" target="_blank">Student Nonviolent Coordinating Committee — SNCC</a></li>
+                <li><a href="https://jimcrowmuseum.ferris.edu/what.htm" target="_blank">Jim Crow Laws (Ferris State University)</a></li>
+                <li><a href="https://kinginstitute.stanford.edu/montgomery-bus-boycott" target="_blank">Montgomery Bus Boycott (King Institute)</a></li>
+                <li><a href="https://kinginstitute.stanford.edu/sit-ins" target="_blank">Sit-ins (King Institute)</a></li>
+                <li><a href="https://kinginstitute.stanford.edu/freedom-summer" target="_blank">Freedom Summer (King Institute)</a></li>
+                <li><a href="https://kinginstitute.stanford.edu/march-washington-jobs-and-freedom" target="_blank">March on Washington (King Institute)</a></li>
+                <li><a href="https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr" target="_blank">Assassination of MLK (King Institute)</a></li>
+                <li><a href="https://www.britannica.com/biography/Coretta-Scott-King" target="_blank">Coretta Scott King (Britannica)</a></li>
+                <li><a href="https://billofrightsinstitute.org/essays/dr-benjamin-spock-and-the-baby-boom" target="_blank">Dr. Spock and the Baby Boom (Bill of Rights Institute)</a></li>
+                <li><a href="https://guides.loc.gov/lgbtq-studies/before-stonewall" target="_blank">Before Stonewall — Homophile Movement (Library of Congress)</a></li>
+                <li><a href="https://www.theguardian.com/lifeandstyle/2019/jun/21/stonewall-san-francisco-riot-tenderloin-neighborhood-trans-women" target="_blank">Compton's Cafeteria Riot (The Guardian)</a></li>
+                <li><a href="https://guides.loc.gov/lgbtq-studies/stonewall-era" target="_blank">Stonewall Uprising (Library of Congress)</a></li>
+                <li><a href="https://womenstrikeforpeace.wordpress.com/wspers/alice-herz/" target="_blank">Alice Herz (Women Strike for Peace)</a></li>
+              </ul>
+            </div>
+
+            <div class="ref-group">
+              <p class="ref-heading">Postwar &amp; Vietnam Today</p>
+              <ul>
+                <li><a href="https://americandiplomacy.web.unc.edu/2023/11/reconciling-with-a-former-enemy-post-war-diplomacy-between-the-us-and-vietnam/" target="_blank">Post-War US–Vietnam Diplomacy (American Diplomacy)</a></li>
+                <li><a href="https://asean.org/the-founding-of-asean/" target="_blank">Founding of ASEAN</a></li>
+                <li><a href="https://www.britannica.com/place/Cambodia/Vietnamese-intervention" target="_blank">Vietnam–Cambodia Tensions (Britannica)</a></li>
+                <li><a href="https://cambodiatribunal.org/history/cambodian-history/khmer-rouge-history/" target="_blank">Khmer Rouge (Cambodia Tribunal)</a></li>
+                <li><a href="https://www.biography.com/political-figures/pol-pot" target="_blank">Pol Pot (Biography.com)</a></li>
+                <li><a href="https://renewvn.org/" target="_blank">RENEW Vietnam — UXO Clearance</a></li>
+                <li><a href="https://www.aspeninstitute.org/programs/agent-orange-in-vietnam-program/cleaning-up-contaminated-soil/" target="_blank">Agent Orange Soil Cleanup (Aspen Institute)</a></li>
+                <li><a href="https://vietnam.travel/places-to-go/southern-vietnam/ho-chi-minh-city" target="_blank">Ho Chi Minh City (Vietnam Tourism)</a></li>
+              </ul>
+            </div>
+
+            <div class="ref-group">
+              <p class="ref-heading">Video Resources</p>
+              <ul>
+                <li><a href="https://openvault.wgbh.org/catalog/V_400B2145193A438B8DBC420ED00E9B21" target="_blank">MLK Jr. on the Vietnam War — 0:52 (WGBH Open Vault)</a></li>
+                <li><a href="https://openvault.wgbh.org/catalog/V_976E90B5D1734E73813BA64129CA151F" target="_blank">Antiwar Ad Campaigns — 3:00 (WGBH Open Vault)</a></li>
+                <li><a href="https://openvault.wgbh.org/catalog/V_040FEDFA36D447ECB57F6110A388198B" target="_blank">Troops Hear Ceasefire Proposal (WGBH Open Vault)</a></li>
+                <li><a href="https://www.youtube.com/watch?v=lIP0QtTewSw" target="_blank">Operation Dewey Canyon III Documentary — 7:07 (YouTube)</a></li>
+                <li><a href="https://www.youtube.com/watch?v=TRYW0tUc3MU" target="_blank">Operation Dewey Canyon III Footage — 2:29 (YouTube)</a></li>
+                <li><a href="https://www.youtube.com/watch?v=89_3DgW_7mg" target="_blank">Vietnam War Combat Footage (YouTube)</a></li>
+                <li><a href="https://www.youtube.com/watch?v=nL-haTwblyE" target="_blank">Vietnamese Farmers and the War (YouTube)</a></li>
+                <li><a href="https://www.youtube.com/watch?v=S2PUIQpAEAQ" target="_blank">Iron Curtain Speech (YouTube)</a></li>
+              </ul>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /accordion -->
+  </section>
+
+  <!-- ── Footer ───────────────────────────────────────────── -->
+  <footer class="site-footer">
+    <p class="mb-0">&copy; Vietnam History Capstone</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
